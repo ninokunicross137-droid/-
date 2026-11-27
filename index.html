@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Семён Медников - Fullstack Developer</title>
+  <meta name="theme-color" content="#f5f5f7">
+  <style>
+    :root {
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --ink: #1d1d1f;
+      --ink-2: #6e6e73;
+      --ink-3: #86868b;
+      --line: rgba(0, 0, 0, 0.08);
+      --blue: #0071e3;
+      --green: #30d158;
+      --purple: #bf5af2;
+      --orange: #ff9500;
+      --radius: 28px;
+      --ease: cubic-bezier(0.4, 0, 0.2, 1);
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { height: 100%; min-height: 100%; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Inter', 'Segoe UI', sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      display: grid;
+      place-items: center;
+      padding: 3rem 1.5rem;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+      overflow-x: hidden;
+      position: relative;
+      min-height: 100vh;
+    }
+
+    body::before {
+      content: "";
+      position: fixed; inset: 0;
+      background:
+        radial-gradient(circle at 15% 10%, rgba(0, 113, 227, 0.06) 0%, transparent 50%),
+        radial-gradient(circle at 85% 90%, rgba(48, 209, 88, 0.05) 0%, transparent 50%),
+        radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 1) 0%, transparent 70%);
+      z-index: 0; pointer-events: none;
+    }
+
+    body::after {
+      content: "";
+      position: fixed; inset: 0;
+      opacity: 0.025; pointer-events: none; z-index: 9999;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+
+    .scene { position: relative; width: 100%; max-width: 520px; z-index: 1; }
+
+    .orb { position: absolute; border-radius: 50%; pointer-events: none; z-index: -1; animation: float 8s ease-in-out infinite; }
+
+    .orb--chrome {
+      width: 180px; height: 180px; top: -60px; left: -80px;
+      background: radial-gradient(circle at 32% 28%,
+        rgba(255,255,255,1) 0%,
+        rgba(240,240,245,0.9) 15%,
+        rgba(200,200,210,0.6) 40%,
+        rgba(160,160,175,0.4) 70%,
+        rgba(120,120,140,0.3) 100%);
+      box-shadow:
+        inset -20px -20px 40px rgba(0,0,0,0.18),
+        inset 15px 15px 30px rgba(255,255,255,0.9),
+        0 40px 80px -20px rgba(0,0,0,0.15);
+    }
+
+    .orb--blue {
+      width: 140px; height: 140px; bottom: -50px; right: -60px;
+      background: radial-gradient(circle at 30% 25%, #7dc4ff 0%, #0071e3 45%, #004b9c 100%);
+      box-shadow:
+        inset -15px -15px 30px rgba(0,0,0,0.25),
+        inset 12px 12px 25px rgba(255,255,255,0.3),
+        0 40px 80px -20px rgba(0,113,227,0.4);
+      animation-delay: -3s;
+    }
+
+    .orb--small {
+      width: 60px; height: 60px; top: 42%; right: -22px;
+      background: radial-gradient(circle at 30% 30%, #ffffff 0%, #e8e8ed 50%, #b8b8c0 100%);
+      box-shadow:
+        inset -8px -8px 15px rgba(0,0,0,0.15),
+        inset 6px 6px 12px rgba(255,255,255,1),
+        0 20px 40px -10px rgba(0,0,0,0.15);
+      animation-delay: -5s;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translate(0, 0); }
+      50%      { transform: translate(10px, -20px); }
+    }
+
+    .card {
+      position: relative;
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 2rem 2rem 1.75rem;
+      box-shadow:
+        0 1px 0 rgba(255, 255, 255, 1) inset,
+        0 1px 3px rgba(0, 0, 0, 0.04),
+        0 20px 40px -20px rgba(0, 0, 0, 0.12),
+        0 40px 80px -40px rgba(0, 0, 0, 0.08);
+      transition: transform 0.4s var(--ease-out), box-shadow 0.4s var(--ease-out);
+      transform-style: preserve-3d;
+      will-change: transform;
+      animation: cardIn 0.9s var(--ease-out) both;
+    }
+
+    @keyframes cardIn {
+      from { opacity: 0; transform: translateY(20px) scale(0.985); }
+      to   { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0.5rem 0.5rem 0.5rem 0.75rem;
+      background: rgba(245, 245, 247, 0.75);
+      backdrop-filter: blur(20px) saturate(180%);
+      -webkit-backdrop-filter: blur(20px) saturate(180%);
+      border-radius: 999px;
+      margin-bottom: 2rem;
+    }
+
+    .nav__left { display: flex; align-items: center; gap: 0.6rem; }
+
+    .nav__mono {
+      width: 30px; height: 30px; border-radius: 50%;
+      background: linear-gradient(135deg, #1d1d1f 0%, #434348 100%);
+      color: #fff; display: grid; place-items: center;
+      font-size: 0.7rem; font-weight: 600; letter-spacing: 0.02em;
+    }
+
+    .nav__name { font-size: 0.8rem; font-weight: 500; color: var(--ink); letter-spacing: -0.01em; }
+
+    .nav__status {
+      display: flex; align-items: center; gap: 0.4rem;
+      padding: 0.3rem 0.7rem;
+      background: rgba(48, 209, 88, 0.1);
+      color: #1a7f37; border-radius: 999px;
+      font-size: 0.7rem; font-weight: 500;
+    }
+
+    .nav__dot {
+      width: 6px; height: 6px; border-radius: 50%;
+      background: var(--green);
+      box-shadow: 0 0 0 0 rgba(48, 209, 88, 0.6);
+      animation: pulse 2s ease-out infinite;
+    }
+
+    @keyframes pulse {
+      0%   { box-shadow: 0 0 0 0 rgba(48, 209, 88, 0.6); }
+      70%  { box-shadow: 0 0 0 8px rgba(48, 209, 88, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(48, 209, 88, 0); }
+    }
+
+    .hero { margin-bottom: 1.5rem; }
+
+    .hero__eyebrow {
+      font-size: 0.75rem; font-weight: 600;
+      letter-spacing: 0.08em; text-transform: uppercase;
+      color: var(--blue); margin-bottom: 0.75rem;
+    }
+
+    .hero__title {
+      font-size: clamp(2.5rem, 7vw, 3.5rem);
+      font-weight: 700; line-height: 0.98;
+      letter-spacing: -0.04em; color: var(--ink);
+      margin-bottom: 0.75rem;
+    }
+
+    .hero__sub {
+      font-size: 1.05rem; font-weight: 400;
+      color: var(--ink-2); letter-spacing: -0.01em;
+      line-height: 1.4; max-width: 38ch;
+    }
+
+    .bio {
+      font-size: 0.88rem; line-height: 1.65;
+      color: var(--ink-2); letter-spacing: -0.005em;
+      margin-bottom: 1.75rem;
+    }
+    .bio strong { color: var(--ink); font-weight: 600; }
+
+    .now {
+      display: flex; align-items: flex-start; gap: 0.75rem;
+      padding: 1rem 1.15rem;
+      background: linear-gradient(135deg, rgba(0, 113, 227, 0.06), rgba(191, 90, 242, 0.06));
+      border-radius: 18px;
+      margin-bottom: 1.75rem;
+      border: 1px solid rgba(0, 113, 227, 0.08);
+    }
+    .now__icon {
+      flex-shrink: 0;
+      width: 30px; height: 30px; border-radius: 8px;
+      background: linear-gradient(135deg, var(--blue), var(--purple));
+      display: grid; place-items: center;
+      font-size: 0.85rem; color: #fff;
+    }
+    .now__content { flex: 1; }
+    .now__label {
+      font-size: 0.65rem; font-weight: 600;
+      text-transform: uppercase; letter-spacing: 0.08em;
+      color: var(--blue); margin-bottom: 0.25rem;
+    }
+    .now__text {
+      font-size: 0.82rem; color: var(--ink);
+      line-height: 1.45; font-weight: 500;
+    }
+
+    .divider { height: 1px; background: var(--line); margin: 2rem -2rem; }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0;
+      margin-bottom: 2rem;
+    }
+
+    .stat { padding: 0 0.4rem; text-align: left; transition: transform 0.25s var(--ease); }
+    .stat:hover { transform: translateY(-2px); }
+
+    .stat:not(:first-child) {
+      border-left: 1px solid var(--line);
+      padding-left: 0.8rem;
+    }
+
+    .stat__num {
+      font-size: 1.05rem; font-weight: 700;
+      letter-spacing: -0.03em; color: var(--ink);
+      margin-bottom: 0.2rem; line-height: 1.15;
+    }
+
+    .stat__label { font-size: 0.68rem; color: var(--ink-3); letter-spacing: -0.005em; }
+
+    .skills { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
+
+    .skills + .skills { margin-top: 0.75rem; margin-bottom: 1.75rem; }
+
+    .skills__label {
+      width: 100%;
+      font-size: 0.65rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-3);
+      margin-bottom: 0.35rem;
+    }
+
+    .skill {
+      padding: 0.4rem 0.8rem;
+      font-size: 0.75rem; font-weight: 500;
+      color: var(--ink-2);
+      background: rgba(245, 245, 247, 0.8);
+      border-radius: 999px;
+      transition: all 0.2s var(--ease);
+      cursor: default;
+    }
+
+    .skill:hover { background: var(--ink); color: #fff; transform: translateY(-1px); }
+
+    .skill--front {
+      background: rgba(0, 113, 227, 0.08);
+      color: #0058b0;
+    }
+
+    .skill--front:hover { background: var(--blue); color: #fff; }
+
+    .skill--back {
+      background: rgba(48, 209, 88, 0.1);
+      color: #1a7f37;
+    }
+
+    .skill--back:hover { background: var(--green); color: #fff; }
+
+    .skill--design {
+      background: rgba(191, 90, 242, 0.08);
+      color: #8e3eb5;
+    }
+
+    .skill--design:hover { background: var(--purple); color: #fff; }
+
+    .actions { display: flex; gap: 0.75rem; margin-bottom: 1.5rem; }
+
+    .btn {
+      flex: 1;
+      display: inline-flex; align-items: center; justify-content: center;
+      gap: 0.4rem;
+      padding: 0.85rem 1.5rem;
+      border-radius: 999px;
+      font-size: 0.85rem; font-weight: 500;
+      text-decoration: none; letter-spacing: -0.01em;
+      transition: all 0.2s var(--ease);
+      position: relative; overflow: hidden;
+    }
+
+    .btn--primary { background: var(--ink); color: #fff; }
+    .btn--primary:hover {
+      background: #000; transform: translateY(-1px);
+      box-shadow: 0 8px 20px -8px rgba(0, 0, 0, 0.4);
+    }
+
+    .btn--primary::after {
+      content: "";
+      position: absolute; inset: 0;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.15), transparent);
+      transform: translateX(-100%);
+      transition: transform 0.6s ease;
+    }
+    .btn--primary:hover::after { transform: translateX(100%); }
+
+    .btn--ghost { background: var(--bg); color: var(--ink); }
+    .btn--ghost:hover { background: #e8e8ed; transform: translateY(-1px); }
+
+    .footer {
+      display: flex; align-items: center; justify-content: space-between;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--line);
+      font-size: 0.72rem; color: var(--ink-3);
+      letter-spacing: -0.005em;
+    }
+
+    .footer__contact { color: var(--blue); text-decoration: none; font-weight: 500; }
+    .footer__contact:hover { text-decoration: underline; }
+
+    @media (max-width: 480px) {
+      body { padding: 2rem 1rem; }
+      .card { padding: 1.5rem 1.25rem 1.25rem; border-radius: 24px; }
+      .divider { margin: 1.5rem -1.25rem; }
+      .hero__title { font-size: 2.2rem; }
+      .stats { grid-template-columns: repeat(2, 1fr); gap: 1rem 0; }
+      .stat:nth-child(3) { border-left: none; padding-left: 0.4rem; }
+      .stat:not(:first-child) { padding-left: 0.4rem; }
+      .stat__num { font-size: 0.95rem; }
+      .orb--chrome { width: 120px; height: 120px; top: -30px; left: -40px; }
+      .orb--blue { width: 100px; height: 100px; bottom: -30px; right: -40px; }
+      .nav__name { display: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.001ms !important;
+        transition-duration: 0.001ms !important;
+      }
+      .card { transform: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="scene">
+    <div class="orb orb--chrome"></div>
+    <div class="orb orb--blue"></div>
+    <div class="orb orb--small"></div>
+
+    <main class="card" id="card">
+      <nav class="nav">
+        <div class="nav__left">
+          <div class="nav__mono">МС</div>
+          <span class="nav__name">Семён Медников</span>
+        </div>
+        <div class="nav__status">
+          <span class="nav__dot"></span>
+          Открыт к стажировке
+        </div>
+      </nav>
+
+      <section class="hero">
+        <div class="hero__eyebrow">Fullstack Developer</div>
+        <h1 class="hero__title">Привет, я Семён.</h1>
+        <p class="hero__sub">Учусь в КП11 на «Информационных системах и программировании». Делаю сайты, приложения и ботов — от идеи до готового результата.</p>
+      </section>
+
+      <p class="bio">
+        Студент <strong>КП11</strong> по специальности <strong>«Информационные системы и программирование»</strong>. Верстаю на HTML, CSS и SCSS, пишу на JavaScript, TypeScript, React и Vue. На бэке — Node.js и Python, плюс учу 1С. Умею не только кодить, но и рисовать интерфейсы — от макета в Figma до готового сайта на Tilda.
+      </p>
+
+      <div class="now">
+        <div class="now__icon">✦</div>
+        <div class="now__content">
+          <div class="now__label">Сейчас в работе</div>
+          <div class="now__text">Telegram-бот с расписанием пар и трекер задач на React. Параллельно изучаю 1С.</div>
+        </div>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="stats">
+        <div class="stat">
+          <div class="stat__num">Frontend</div>
+          <div class="stat__label">React, Vue</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num">Backend</div>
+          <div class="stat__label">Node.js, Python</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num">Дизайн</div>
+          <div class="stat__label">Figma, Tilda</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num">1С</div>
+          <div class="stat__label">Изучаю</div>
+        </div>
+      </div>
+
+      <div class="skills">
+        <div class="skills__label">Frontend</div>
+        <span class="skill skill--front">HTML</span>
+        <span class="skill skill--front">CSS</span>
+        <span class="skill skill--front">SCSS</span>
+        <span class="skill skill--front">JavaScript</span>
+        <span class="skill skill--front">TypeScript</span>
+        <span class="skill skill--front">React</span>
+        <span class="skill skill--front">Vue</span>
+        <span class="skill skill--front">Tailwind</span>
+        <span class="skill skill--front">Vite</span>
+      </div>
+
+      <div class="skills">
+        <div class="skills__label">Backend</div>
+        <span class="skill skill--back">Node.js</span>
+        <span class="skill skill--back">Python</span>
+        <span class="skill skill--back">SQL</span>
+        <span class="skill skill--back">PostgreSQL</span>
+        <span class="skill skill--back">1С</span>
+        <span class="skill skill--back">Git</span>
+      </div>
+
+      <div class="skills">
+        <div class="skills__label">Дизайн и конструкторы</div>
+        <span class="skill skill--design">Figma</span>
+        <span class="skill skill--design">Tilda</span>
+        <span class="skill skill--design">Photoshop</span>
+        <span class="skill skill--design">Premier</span>
+        <span class="skill skill--design">CapCut</span>
+      </div>
+
+      <div class="actions">
+        <a href="mailto:Simon.mednikov@gmail.com" class="btn btn--primary">Написать →</a>
+        <a href="https://github.com/ninokunicross137-droid" target="_blank" rel="noopener" class="btn btn--ghost">GitHub</a>
+      </div>
+
+      <footer class="footer">
+        <span>simon.mednikov@gmail.com</span>
+        <a href="mailto:Simon.mednikov@gmail.com" class="footer__contact">Связаться</a>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      var card = document.getElementById('card');
+      if (!card) return;
+      var tx = 0, ty = 0, cx = 0, cy = 0, raf = null;
+
+      function tick() {
+        cx += (tx - cx) * 0.12;
+        cy += (ty - cy) * 0.12;
+        card.style.transform =
+          'perspective(1200px) rotateY(' + cx.toFixed(2) + 'deg) rotateX(' + (-cy).toFixed(2) + 'deg)';
+        if (Math.abs(tx - cx) > 0.01 || Math.abs(ty - cy) > 0.01) {
+          raf = requestAnimationFrame(tick);
+        } else {
+          raf = null;
+        }
+      }
+
+      document.addEventListener('mousemove', function (e) {
+        var x = (e.clientX / window.innerWidth - 0.5) * 2;
+        var y = (e.clientY / window.innerHeight - 0.5) * 2;
+        tx = x * 6;
+        ty = y * 6;
+        if (!raf) raf = requestAnimationFrame(tick);
+      });
+
+      document.addEventListener('mouseleave', function () {
+        tx = 0; ty = 0;
+        if (!raf) raf = requestAnimationFrame(tick);
+      });
+    })();
+  </script>
+</body>
+</html>
