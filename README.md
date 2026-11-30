@@ -1,93 +1,117 @@
 <div align="center">
 
-# Семён Медников
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:38BDF8&height=190&section=header&text=Semyon%20Mednikov&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Fullstack%20Developer%20%7C%20Open%20to%20Internships&descAlignY=60&descSize=16" width="100%" alt="Semyon Mednikov — Fullstack Developer">
 
-**Fullstack Developer · студент КП11 · открыт к стажировке**
-
-Разрабатываю веб-приложения и backend-сервисы — от интерфейса до API и базы данных.
-
-<a href="mailto:simon.mednikov@gmail.com"><img src="https://img.shields.io/badge/Email-Написать-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-<a href="https://github.com/ninokunicross137-droid"><img src="https://img.shields.io/badge/GitHub-Найти_меня-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="mailto:simon.mednikov@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://github.com/ninokunicross137-droid"><img src="https://img.shields.io/badge/GitHub-Profile-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 
 </div>
 
 ---
 
-## Обо мне
+## 👋 Обо мне
 
-Учусь в **КП11** по специальности **«Информационные системы и программирование»**. Интересуюсь fullstack-разработкой, созданием удобных интерфейсов, проектированием REST API и работой с базами данных.
+Я **Семён Медников**, студент КП11 по специальности **«Информационные системы и программирование»**. Развиваюсь в fullstack-разработке: создаю интерфейсы, разрабатываю REST API и работаю с базами данных.
 
-- Разрабатываю frontend на React, Vue и TypeScript
-- Создаю backend-сервисы на Node.js и Python
-- Работаю с PostgreSQL и SQL
-- Использую Git, Figma и современные инструменты разработки
-- Изучаю 1С и продолжаю развивать backend-навыки
-- **Открыт к стажировке, практике и интересным проектам**
+- 💻 Frontend: React, Vue, JavaScript и TypeScript
+- ⚙️ Backend: Node.js, Express и Python
+- 🗄️ Базы данных: PostgreSQL и SQL
+- 🎨 UI/UX и инструменты: Figma, Tilda, Photoshop, Canva и Notion
+- 📚 Дополнительно изучаю 1С и углубляю знания backend-разработки
+- 🚀 **Открыт к стажировке, практике и командным проектам**
 
-## Технологический стек
+## 🧰 Технологии и инструменты
+
+<div align="center">
 
 **Frontend**
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Vue](https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+<img src="https://skillicons.dev/icons?i=html,css,sass,js,ts,react,vue,tailwind,vite" alt="Frontend technologies">
 
-**Backend и базы данных**
+**Backend & Database**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=databricks&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+<img src="https://skillicons.dev/icons?i=nodejs,express,python,postgres,git" alt="Backend and database technologies">
 
-**Дизайн и рабочие инструменты**
+**Design & Tools**
 
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![Tilda](https://img.shields.io/badge/Tilda-000000?style=flat-square&logo=tilda&logoColor=white)
-![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)
-
-## Избранные проекты
-
-| Проект | Описание | Стек |
-|---|---|---|
-| [VERONIKA API](https://github.com/ninokunicross137-droid/veronika-api) | API сервиса онлайн-записи и управления доступностью | Node.js · Express · PostgreSQL |
-| [VERONIKA Salon API](https://github.com/ninokunicross137-droid/veronikasalon-api0) | Backend для салона с REST API и email-уведомлениями | Node.js · Express · PostgreSQL |
-| [ghmrr](https://github.com/ninokunicross137-droid/ghmrr) | Проект системы бронирования и расписания | Node.js · PostgreSQL |
-| [Casino for Android Studio](https://github.com/ninokunicross137-droid/casino-for-android-studio) | Android-проект | Android Studio |
-
-## Сейчас изучаю и развиваю
-
-- Архитектуру backend-приложений и REST API
-- Работу с PostgreSQL и проектирование баз данных
-- TypeScript и современные frontend-подходы
-- Интеграции и автоматизацию
-
-## GitHub статистика
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ninokunicross137-droid&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub statistics">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ninokunicross137-droid&layout=compact&hide_border=true&theme=transparent" alt="Most used languages">
+<img src="https://skillicons.dev/icons?i=figma,ps,notion" alt="Design and productivity tools">
 
 </div>
 
-## Контакты
+## 🚀 Избранные проекты
 
-- **Email:** [simon.mednikov@gmail.com](mailto:simon.mednikov@gmail.com)
-- **GitHub:** [@ninokunicross137-droid](https://github.com/ninokunicross137-droid)
+<table>
+<tr>
+<td width="50%" valign="top">
 
----
+### [VERONIKA API](https://github.com/ninokunicross137-droid/veronika-api)
+
+Backend для системы онлайн-записи: управление доступностью и бронированиями.
+
+**Стек:** Node.js · Express · PostgreSQL
+
+</td>
+<td width="50%" valign="top">
+
+### [VERONIKA Salon API](https://github.com/ninokunicross137-droid/veronikasalon-api0)
+
+REST API для салона с обработкой запросов и email-уведомлениями.
+
+**Стек:** Node.js · Express · PostgreSQL · Resend
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [ghmrr](https://github.com/ninokunicross137-droid/ghmrr)
+
+Проект backend-системы бронирования и управления расписанием.
+
+**Стек:** Node.js · PostgreSQL
+
+</td>
+<td width="50%" valign="top">
+
+### [Casino for Android Studio](https://github.com/ninokunicross137-droid/casino-for-android-studio)
+
+Android Studio project. Репозиторий пока не содержит опубликованной документации реализации.
+
+**Платформа:** Android Studio
+
+</td>
+</tr>
+</table>
+
+## 📈 GitHub статистика
 
 <div align="center">
 
-**Спасибо за визит! Буду рад новым знакомствам, стажировкам и совместным проектам.**
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ninokunicross137-droid&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub statistics">
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ninokunicross137-droid&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages">
+
+<img width="70%" src="https://streak-stats.demolab.com?user=ninokunicross137-droid&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
+
+</div>
+
+## 🎯 Сейчас развиваюсь в
+
+- Архитектуре backend-приложений и проектировании REST API
+- PostgreSQL, структуре и оптимизации баз данных
+- TypeScript и создании современных frontend-приложений
+- Интеграциях внешних сервисов и автоматизации
+
+## 📬 Контакты
+
+<div align="center">
+
+<a href="mailto:simon.mednikov@gmail.com"><img src="https://img.shields.io/badge/Gmail-simon.mednikov%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://github.com/ninokunicross137-droid"><img src="https://img.shields.io/badge/GitHub-ninokunicross137--droid-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+
+<br><br>
+
+*Буду рад знакомству, стажировке и совместной разработке!*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:38BDF8&height=100&section=footer" width="100%" alt="">
 
 </div>
