@@ -1,30 +1,30 @@
 <div align="center">
 
-# Привет, я Семён Медников 👋
+# Семён Медников
 
-### Fullstack Developer · студент КП11 · открыт к стажировке
+**Fullstack Developer · студент КП11 · открыт к стажировке**
 
-Создаю веб-приложения, сервисы и ботов — от идеи и интерфейса до backend-логики.
+Разрабатываю веб-приложения и backend-сервисы — от интерфейса до API и базы данных.
 
-[![Email](https://img.shields.io/badge/Email-Simon.mednikov%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Simon.mednikov@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-ninokunicross137--droid-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ninokunicross137-droid)
+<a href="mailto:simon.mednikov@gmail.com"><img src="https://img.shields.io/badge/Email-Написать-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://github.com/ninokunicross137-droid"><img src="https://img.shields.io/badge/GitHub-Найти_меня-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 
 </div>
 
 ---
 
-## 👨‍💻 Обо мне
+## Обо мне
 
-Я студент **КП11**, учусь по специальности **«Информационные системы и программирование»**. Мне нравится создавать полноценные цифровые продукты: продумывать интерфейс, писать клиентскую и серверную части и доводить проекты до рабочего состояния.
+Учусь в **КП11** по специальности **«Информационные системы и программирование»**. Интересуюсь fullstack-разработкой, созданием удобных интерфейсов, проектированием REST API и работой с базами данных.
 
-- 🎓 Изучаю информационные системы и программирование
-- 💻 Работаю с JavaScript, TypeScript, React, Vue, Node.js и Python
-- 🧩 Разрабатываю веб-приложения, API и Telegram-ботов
-- 🎨 Проектирую интерфейсы в Figma, работаю с Tilda
-- 🌱 Сейчас развиваю навыки backend-разработки и изучаю 1С
-- 🟢 **Открыт к стажировке и интересным проектам**
+- Разрабатываю frontend на React, Vue и TypeScript
+- Создаю backend-сервисы на Node.js и Python
+- Работаю с PostgreSQL и SQL
+- Использую Git, Figma и современные инструменты разработки
+- Изучаю 1С и продолжаю развивать backend-навыки
+- **Открыт к стажировке, практике и интересным проектам**
 
-## 🛠️ Технологии и инструменты
+## Технологический стек
 
 **Frontend**
 
@@ -45,9 +45,8 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=databricks&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![1C](https://img.shields.io/badge/1С-FFD700?style=flat-square&logo=1c&logoColor=black)
 
-**Дизайн и инструменты**
+**Дизайн и рабочие инструменты**
 
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Tilda](https://img.shields.io/badge/Tilda-000000?style=flat-square&logo=tilda&logoColor=white)
@@ -55,38 +54,40 @@
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
 ![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)
 
-## 🚀 Проекты
+## Избранные проекты
 
-| Проект | Описание | Технологии |
+| Проект | Описание | Стек |
 |---|---|---|
-| [VERONIKA — Booking API](https://github.com/ninokunicross137-droid/veronika-api) | Backend API для сервиса записи | Node.js, Express, PostgreSQL |
-| [VERONIKA Salon](https://github.com/ninokunicross137-droid/veronikasalon-api0) | Веб-проект салона с клиентской и серверной частью | JavaScript, HTML, CSS |
-| [ghmrr](https://github.com/ninokunicross137-droid/ghmrr) | Backend-проект и интеграции | Node.js, PostgreSQL |
+| [VERONIKA API](https://github.com/ninokunicross137-droid/veronika-api) | API сервиса онлайн-записи и управления доступностью | Node.js · Express · PostgreSQL |
+| [VERONIKA Salon API](https://github.com/ninokunicross137-droid/veronikasalon-api0) | Backend для салона с REST API и email-уведомлениями | Node.js · Express · PostgreSQL |
+| [ghmrr](https://github.com/ninokunicross137-droid/ghmrr) | Проект системы бронирования и расписания | Node.js · PostgreSQL |
+| [Casino for Android Studio](https://github.com/ninokunicross137-droid/casino-for-android-studio) | Android-проект | Android Studio |
 
-*В работе также: Telegram-бот с расписанием занятий и трекер задач на React.*
+## Сейчас изучаю и развиваю
 
-## 📊 GitHub
+- Архитектуру backend-приложений и REST API
+- Работу с PostgreSQL и проектирование баз данных
+- TypeScript и современные frontend-подходы
+- Интеграции и автоматизацию
+
+## GitHub статистика
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ninokunicross137-droid&show_icons=true&hide_border=true&theme=default&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ninokunicross137-droid&layout=compact&hide_border=true&theme=default" alt="Most used languages" />
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=ninokunicross137-droid&theme=default&hide_border=true)](https://git.io/streak-stats)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ninokunicross137-droid&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub statistics">
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ninokunicross137-droid&layout=compact&hide_border=true&theme=transparent" alt="Most used languages">
 
 </div>
 
-## 📬 Контакты
+## Контакты
 
-- **Email:** [Simon.mednikov@gmail.com](mailto:Simon.mednikov@gmail.com)
+- **Email:** [simon.mednikov@gmail.com](mailto:simon.mednikov@gmail.com)
 - **GitHub:** [@ninokunicross137-droid](https://github.com/ninokunicross137-droid)
 
 ---
 
 <div align="center">
 
-*«Мастер — это ученик, который не остановился.»*
-
-**Спасибо, что заглянули!** ⭐
+**Спасибо за визит! Буду рад новым знакомствам, стажировкам и совместным проектам.**
 
 </div>
